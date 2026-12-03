@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Pod
+metadata:
+ name: labels
+ namespace: roboshop
+ labels:
+   project: roboshsop
+   component: frontend
+   environment: dev
