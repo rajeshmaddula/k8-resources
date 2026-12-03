@@ -10,10 +10,10 @@ spec:
       # soft limit
       requests:
         memory: "64Mi"
-        cpu: "100M"
+        cpu: "100m"
       # hard limit
       limits:
         memory: "128Mi"
-        cpu: "150M"
+        cpu: "150m"
 
 
