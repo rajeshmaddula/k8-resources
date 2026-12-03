@@ -1,8 +1,7 @@
 apiVersion: v1
 kind: Pod
 metadata:
- name: nginx
- namespace: roboshop
+ name: pod-configmap
 spec:
   containers:
   - name: nginx
