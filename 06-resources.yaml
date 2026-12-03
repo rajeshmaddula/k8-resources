@@ -12,7 +12,7 @@ spec:
         memory: "64Mi"
         cpu: "100M"
       # hard limit
-      limit:
+      limits:
         memory: "128Mi"
         cpu: "150M"
 
